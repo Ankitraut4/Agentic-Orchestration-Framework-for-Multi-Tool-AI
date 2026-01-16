@@ -4,11 +4,10 @@ version = "1.1.1"
 requires-python = ">=3.9"
 description = "A multi-agent framework with native support for Snowflake services"
 authors = [
-  { name = "Alejandro Herrera", email = "alejandro.herrera@snowflake.com" },
+  { name = "Ankitraut4", email = "" },
 ]
 maintainers = [
-  { name = "Alejandro Herrera", email = "alejandro.herrera@snowflake.com" },
-  { name = "Tyler White", email = "tyler.white@snowflake.com" },
+  { name = "Ankitraut4", email = "" },
 ]
 readme = "README.md"
 license = {file = "LICENSE"}
@@ -20,8 +19,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Snowflake-Labs/orchestration-framework.git"
-Issues = "https://github.com/Snowflake-Labs/orchestration-framework/issues"
+Repository = "https://github.com/Ankitraut4/Agentic-Orchestration-Framework-for-Multi-Tool-AI.git"
+Issues = "https://github.com/Ankitraut4/Agentic-Orchestration-Framework-for-Multi-Tool-AI/issues"
 
 [project.optional-dependencies]
 trulens = [
